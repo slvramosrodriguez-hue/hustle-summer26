@@ -14,6 +14,21 @@ print("first character of username")
 # ticket 3
 
 print("welcome to loop, " + username)
+print(f"welcome to Loop, @{jellyfish3}.")
+
+#Predict they will lokk identical.
+#  the f string methon becuase is easier to understand it.
+
+#ticket 4
+
+jellyfish[0] = "X" #run this, it breaks on purpose
+
+
+
+
+
+
+
 
 
 
